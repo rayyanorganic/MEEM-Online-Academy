@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#071a36">
+<title>MEEM Online Academy</title>
+<style>
+:root{--navy:#071a36;--navy2:#103b68;--blue:#1769aa;--sky:#eaf5ff;--gold:#e8bd62;--ink:#142d49;--muted:#64778c;--green:#087b55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Nastaliq Urdu",sans-serif;background:linear-gradient(180deg,#f5faff 0%,#eaf4fc 100%);color:var(--ink)}
+.hero{position:relative;min-height:260px;padding:30px 18px 28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:linear-gradient(90deg,rgba(5,19,41,.45),rgba(5,19,41,.88)),url('hero.jpg') left center/cover no-repeat;border-bottom:4px solid var(--gold)}
+.hero:after{content:"";position:absolute;inset:12px;border:1px solid rgba(232,189,98,.65);border-radius:18px;pointer-events:none}
+.hero-content{position:relative;z-index:1;width:min(100%,560px);padding:6px 8px}
+.brand{display:inline-block;padding:10px 22px;border:1px solid var(--gold);border-radius:999px;background:linear-gradient(120deg,#071a36,#14518a);box-shadow:0 5px 18px #0006;color:#fff;font-size:clamp(16px,4.3vw,22px);font-weight:900;letter-spacing:.7px}
+.tag{margin:13px 0 4px;color:#fff1cf;font-size:clamp(15px,4vw,19px);text-shadow:0 2px 5px #000}
+.main-title{margin:2px 0 10px;color:#f6d27b;font-size:clamp(34px,9vw,49px);font-weight:1000;line-height:1.35;text-shadow:0 2px 0 #a87825,0 5px 12px #000}
+.sub{display:inline-block;padding:9px 24px;border:1px solid var(--gold);border-radius:999px;background:linear-gradient(110deg,#071a36,#174c82);font-size:14px;font-weight:900;letter-spacing:1.4px;box-shadow:0 4px 13px #0006}
+.intro{text-align:center;padding:22px 14px 10px}.intro strong{display:block;color:#153b63;font-size:clamp(17px,4.5vw,22px);line-height:1.6}.intro span{display:block;margin-top:5px;color:var(--muted);font-size:13px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;padding:14px 12px 24px;max-width:920px;margin:0 auto}
+.card{display:flex;flex-direction:column;min-width:0;padding:9px;background:#fff;border:1px solid #dce9f4;border-radius:15px;box-shadow:0 5px 16px rgba(13,39,72,.09)}
+.cover{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;background:#f1f7fc;border:1px solid #e7eef5;border-radius:10px}
+.booktitle{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:7px 2px;color:#183653;font-size:13px;font-weight:700;line-height:1.4;overflow-wrap:anywhere}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:auto}
+.btn{display:flex;align-items:center;justify-content:center;min-width:0;width:100%;min-height:38px;padding:8px 2px;border:0;border-radius:9px;color:#fff;font-size:9px;font-weight:900;line-height:1;white-space:nowrap;text-decoration:none;letter-spacing:0}
+.read{background:linear-gradient(135deg,#0a8a60,#056044);box-shadow:0 2px 0 #034832}.download{background:linear-gradient(135deg,#287ac6,#12518f);box-shadow:0 2px 0 #0b3c70}
+.wa{margin:4px 12px 22px;padding:17px 12px;text-align:center;color:#fff;background:linear-gradient(120deg,#071a36,#124b80);border:1px solid var(--gold);border-radius:15px;box-shadow:0 7px 18px #0a2b4a22}.wa small{display:block;margin-bottom:7px;color:#f0d9a5;font-size:12px}.wa a{color:#fff;text-decoration:none;font-size:18px;font-weight:800}.foot{text-align:center;padding:0 10px 22px;color:#74869a;font-size:11px}
+@media(min-width:600px){.hero{min-height:330px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:18px}.card{padding:11px}.booktitle{font-size:14px;min-height:54px}.btn{font-size:12px;min-height:42px}}
+@media(max-width:350px){.grid{gap:8px;padding:10px 8px}.card{padding:6px}.booktitle{font-size:11px;min-height:44px}.btn{font-size:10px;min-height:35px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="hero-content"><div class="brand">MEEM ONLINE ACADEMY</div><div class="tag">سیکھیے اور کمائیے</div><div class="main-title">سکلز کا خزانہ</div><div class="sub">DIGITAL LIBRARY</div></div></header>
+<section class="intro"><strong>اپنی پسند کی کتاب منتخب کریں</strong><span>پڑھیں، سیکھیں اور اپنی مہارت کو آگے بڑھائیں</span></section>
+<main class="grid" id="books" aria-label="Digital library books"></main>
+<div class="wa"><small>مزید معلومات اور رہنمائی کے لیے رابطہ کریں</small><a href="https://wa.me/923012242100" target="_blank" rel="noopener">WhatsApp&nbsp; 03012242100</a></div>
+<footer class="foot">MEEM Online Academy · Learn • Practice • Earn</footer>
+<script>
+const books=[{"title":"Meta Muse AI Urdu Professional Book","file":"books/book01.pdf","cover":"covers/book01.jpg"},{"title":"Freelancing Course","file":"books/book02.pdf","cover":"covers/book02.jpg"},{"title":"Facebook Monetization Urdu Guide","file":"books/book03.pdf","cover":"covers/book03.jpg"},{"title":"کاروبار کیسے شروع کریں؟","file":"books/book04.pdf","cover":"covers/book04.jpg"},{"title":"Instagram Course","file":"books/book05.pdf","cover":"covers/book05.jpg"},{"title":"AI Course","file":"books/book06.pdf","cover":"covers/book06.jpg"},{"title":"MS Word Course","file":"books/book07.pdf","cover":"covers/book07.jpg"},{"title":"Claude AI Professional Book","file":"books/book08.pdf","cover":"covers/book08.jpg"},{"title":"AI Animation","file":"books/book09.pdf","cover":"covers/book09.jpg"},{"title":"YouTube Course","file":"books/book10.pdf","cover":"covers/book10.jpg"},{"title":"Amazon Course","file":"books/book11.pdf","cover":"covers/book11.jpg"},{"title":"Digital Marketing Course","file":"books/book12.pdf","cover":"covers/book12.jpg"},{"title":"E-Commerce Course","file":"books/book13.pdf","cover":"covers/book13.jpg"},{"title":"MS Excel Course","file":"books/book14.pdf","cover":"covers/book14.jpg"},{"title":"Shopify Course","file":"books/book15.pdf","cover":"covers/book15.jpg"},{"title":"Graphic Design Mastery","file":"books/book16.pdf","cover":"covers/book16.jpg"},{"title":"Facebook Course","file":"books/book17.pdf","cover":"covers/book17.jpg"},{"title":"Google AI Studio Urdu Professional Book","file":"books/book18.pdf","cover":"covers/book18.jpg"}];
+function readBook(name){if(window.MeemBooks){MeemBooks.readBook(name)}else{window.open("books/"+name,"_blank")}}
+function downloadBook(name){if(window.MeemBooks){MeemBooks.downloadBook(name)}else{const a=document.createElement("a");a.href="books/"+name;a.download=name;document.body.appendChild(a);a.click();a.remove()}}
+const root=document.getElementById('books');books.forEach((b,i)=>{const card=document.createElement('article');card.className='card';const img=document.createElement('img');img.className='cover';img.src=b.cover;img.alt=b.title;const title=document.createElement('div');title.className='booktitle';title.textContent=(i+1)+'. '+b.title;const actions=document.createElement('div');actions.className='actions';const read=document.createElement('button');read.className='btn read';read.type='button';read.textContent='READ';read.addEventListener('click',()=>readBook(b.file.split('/').pop()));const download=document.createElement('button');download.className='btn download';download.type='button';download.textContent='DOWNLOAD';download.addEventListener('click',()=>downloadBook(b.file.split('/').pop()));actions.append(read,download);card.append(img,title,actions);root.appendChild(card)});
+</script>
+</body></html>
